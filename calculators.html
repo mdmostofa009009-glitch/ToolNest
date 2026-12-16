@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free Online Calculators - Percentage, Discount, Tip & Average | ToolNest</title>
+<meta name="description" content="Use free online calculators from ToolNest. Calculate percentages, discounts, tips and averages quickly. Simple, accurate and mobile-friendly calculators.">
+<meta name="keywords" content="free online calculator, percentage calculator, discount calculator, tip calculator, average calculator, online math tools">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/calculators.html">
+
+<meta property="og:title" content="Free Online Calculators | ToolNest">
+<meta property="og:description" content="Calculate percentages, discounts, tips and averages with free online calculators.">
+<meta property="og:type" content="website">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#172033;line-height:1.65}
+a{text-decoration:none;color:inherit}
+header{background:#fff;border-bottom:1px solid #e5e7eb;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:800;color:#2563eb}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+nav a:hover{color:#2563eb}
+.hero{background:linear-gradient(120deg,#1e3a8a,#6366f1);color:#fff;text-align:center;padding:55px 18px}
+.hero h1{font-size:34px;line-height:1.3;margin-bottom:12px}
+.hero p{max-width:700px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:35px auto;padding:0 16px}
+.intro{text-align:center;margin-bottom:25px}
+.intro h2{font-size:27px;margin-bottom:8px}
+.calculator{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:20px 0;box-shadow:0 4px 15px #0f172a08}
+.calculator h2{font-size:22px;color:#1e3a8a;margin-bottom:7px}
+.calculator p{color:#64748b;margin-bottom:14px}
+label{display:block;font-weight:600;margin-top:12px}
+input{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;margin-top:6px}
+button{border:0;border-radius:8px;padding:12px 18px;background:#2563eb;color:white;font-weight:600;font-size:14px;cursor:pointer;margin-top:15px}
+button:hover{background:#1d4ed8}
+.secondary{background:#475569;margin-left:5px}
+.result{background:#eff6ff;border:1px solid #bfdbfe;border-radius:9px;padding:14px;margin-top:15px;font-size:17px;font-weight:600;color:#1e3a8a;overflow-wrap:anywhere}
+.info{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:22px;margin:20px 0}
+.info h2{margin-bottom:12px;color:#1e3a8a}
+.info h3{margin-top:13px;margin-bottom:5px}
+.faq{border-bottom:1px solid #e5e7eb;padding:14px 0}
+.faq h3{font-size:17px;margin-bottom:5px}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:28px 15px;margin-top:45px}
+footer a{color:#fff;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}header{padding:13px 4%}nav{gap:10px}.calculator{padding:16px}}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebPage",
+ "name":"Free Online Calculators",
+ "description":"Free percentage, discount, tip and average calculators.",
+ "url":"https://holy-grass-e5a0.mdmostofa009009.workers.dev/calculators.html"
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="image-tools.html">Image Tools</a>
+<a href="pdf-tools.html">PDF Tools</a>
+<a href="ai-tools.html">Text Tools</a>
+<a href="calculators.html">Calculators</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Calculators</h1>
+<p>Calculate percentages, discounts, tips and averages with simple, fast and free online calculators. No registration required.</p>
+</section>
+
+<main class="container">
+
+<div class="intro">
+<h2>Choose Your Calculator</h2>
+<p>Use these free calculators for shopping, budgeting, schoolwork and everyday math. Enter your numbers to get an instant result.</p>
+</div>
+
+<section class="calculator">
+<h2>1. Percentage Calculator</h2>
+<p>Find what percentage one number is of another, or calculate a percentage of a number.</p>
+
+<label for="percentValue">What is the percentage?</label>
+<input type="number" id="percentValue" placeholder="Example: 20">
+
+<label for="percentTotal">Of which number?</label>
+<input type="number" id="percentTotal" placeholder="Example: 200">
+
+<button onclick="calculatePercentage()">Calculate Percentage</button>
+<button class="secondary" onclick="clearCalc(['percentValue','percentTotal'],'percentResult')">Clear</button>
+
+<div class="result" id="percentResult" aria-live="polite">Your result will appear here.</div>
+</section>
+
+<section class="calculator">
+<h2>2. Discount Calculator</h2>
+<p>Find the amount you save and the final price after a discount.</p>
+
+<label for="originalPrice">Original Price</label>
+<input type="number" id="originalPrice" min="0" step="any" placeholder="Example: 100">
+
+<label for="discountRate">Discount Percentage (%)</label>
+<input type="number" id="discountRate" min="0" max="100" step="any" placeholder="Example: 25">
+
+<button onclick="calculateDiscount()">Calculate Discount</button>
+<button class="secondary" onclick="clearCalc(['originalPrice','discountRate'],'discountResult')">Clear</button>
+
+<div class="result" id="discountResult" aria-live="polite">Your result will appear here.</div>
+</section>
+
+<section class="calculator">
+<h2>3. Tip Calculator</h2>
+<p>Calculate a tip amount and the total bill. You can also divide the bill among people.</p>
+
+<label for="billAmount">Bill Amount</label>
+<input type="number" id="billAmount" min="0" step="any" placeholder="Example: 80">
+
+<label for="tipRate">Tip Percentage (%)</label>
+<input type="number" id="tipRate" min="0" step="any" placeholder="Example: 15">
+
+<label for="peopleCount">Number of People</label>
+<input type="number" id="peopleCount" min="1" step="1" value="1">
+
+<button onclick="calculateTip()">Calculate Tip</button>
+<button class="secondary" onclick="clearCalc(['billAmount','tipRate','peopleCount'],'tipResult')">Clear</button>
+
+<div class="result" id="tipResult" aria-live="polite">Your result will appear here.</div>
+</section>
+
+<section class="calculator">
+<h2>4. Average Calculator</h2>
+<p>Enter multiple numbers separated by commas or spaces to calculate their average.</p>
+
+<label for="averageNumbers">Enter Your Numbers</label>
+<textarea id="averageNumbers" placeholder="Example: 10, 20, 30, 40" style="width:100%;min-height:110px;padding:13px;border:1px solid #cbd5e1;border-radius:8px;font:16px Arial;margin-top:6px"></textarea>
+
+<button onclick="calculateAverage()">Calculate Average</button>
+<button class="secondary" onclick="clearCalc(['averageNumbers'],'averageResult')">Clear</button>
+
+<div class="result" id="averageResult" aria-live="polite">Your result will appear here.</div>
+</section>
+
+<section class="info">
+<h2>Why Use ToolNest Calculators?</h2>
+<h3>Free and Easy to Use</h3>
+<p>All calculators on this page are free to use. No account or subscription is required.</p>
+
+<h3>Instant Results</h3>
+<p>Enter your numbers and calculate results with one click.</p>
+
+<h3>Mobile Friendly</h3>
+<p>Use these calculators on smartphones, tablets and desktop computers.</p>
+
+<h3>Browser Based</h3>
+<p>Your calculations are performed in your browser. Your entered numbers are not uploaded to a ToolNest calculation server.</p>
+</section>
+
+<section class="info">
+<h2>How to Use These Calculators</h2>
+<h3>Percentage Calculator</h3>
+<p>Enter a percentage and a total number. The calculator finds the percentage amount.</p>
+
+<h3>Discount Calculator</h3>
+<p>Enter the original price and discount rate to see how much you save and the final price.</p>
+
+<h3>Tip Calculator</h3>
+<p>Enter your bill, tip percentage and number of people to calculate the tip and amount per person.</p>
+
+<h3>Average Calculator</h3>
+<p>Enter numbers separated by commas or spaces. The calculator adds them and divides the total by the number of values.</p>
+</section>
+
+<section class="info">
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+<h3>Are ToolNest calculators free?</h3>
+<p>Yes. These online calculators are free to use without registration.</p>
+</div>
+
+<div class="faq">
+<h3>Can I use these calculators on my phone?</h3>
+<p>Yes. The page is designed for mobile phones, tablets and computers.</p>
+</div>
+
+<div class="faq">
+<h3>How do I calculate a discount?</h3>
+<p>Enter the original price and discount percentage. The calculator shows the amount saved and the final price.</p>
+</div>
+
+<div class="faq">
+<h3>How does the average calculator work?</h3>
+<p>It adds all valid numbers and divides the sum by the number of values entered.</p>
+</div>
+
+<div class="faq">
+<h3>Are my calculations uploaded to a server?</h3>
+<p>No. The calculations are performed locally in your browser.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 ToolNest. Free Online Tools for Everyone.</p>
+<p style="margin-top:10px">
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+</p>
+</footer>
+
+<script>
+function numberValue(id){
+ return Number(document.getElementById(id).value);
+}
+function showError(id,message){
+ document.getElementById(id).textContent=message;
+}
+function money(value){
+ return value.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+
+function calculatePercentage(){
+ const p=numberValue('percentValue');
+ const total=numberValue('percentTotal');
+ if(document.getElementById('percentValue').value.trim()===''||document.getElementById('percentTotal').value.trim()===''){
+ showError('percentResult','Please enter both numbers.');return;
+ }
+ if(!Number.isFinite(p)||!Number.isFinite(total)){
+ showError('percentResult','Please enter valid numbers.');return;
+ }
+ showError('percentResult',p+'% of '+total+' = '+money((p/100)*total));
+}
+
+function calculateDiscount(){
+ const price=numberValue('originalPrice');
+ const rate=numberValue('discountRate');
+ if(document.getElementById('originalPrice').value.trim()===''||document.getElementById('discountRate').value.trim()===''){
+ showError('discountResult','Please enter the price and discount percentage.');return;
+ }
+ if(!Number.isFinite(price)||!Number.isFinite(rate)||price<0||rate<0||rate>100){
+ showError('discountResult','Enter a valid price and a discount between 0 and 100%.');return;
+ }
+ const saved=price*rate/100;
+ const finalPrice=price-saved;
+ showError('discountResult','You Save: '+money(saved)+' | Final Price: '+money(finalPrice));
+}
+
+function calculateTip(){
+ const bill=numberValue('billAmount');
+ const rate=numberValue('tipRate');
+ const people=numberValue('peopleCount');
+ if(document.getElementById('billAmount').value.trim()===''||document.getElementById('tipRate').value.trim()===''){
+ showError('tipResult','Please enter the bill amount and tip percentage.');return;
+ }
+ if(!Number.isFinite(bill)||!Number.isFinite(rate)||!Number.isInteger(people)||bill<0||rate<0||people<1){
+ showError('tipResult','Please enter valid values. The number of people must be at least 1.');return;
+ }
+ const tip=bill*rate/100;
+ const total=bill+tip;
+ showError('tipResult','Tip: '+money(tip)+' | Total Bill: '+money(total)+' | Per Person: '+money(total/people));
+}
+
+function calculateAverage(){
+ const raw=document.getElementById('averageNumbers').value.trim();
+ if(!raw){showError('averageResult','Please enter some numbers.');return;}
+ const parts=raw.split(/[\s,;]+/).filter(Boolean);
+ const values=parts.map(Number);
+ if(values.some(v=>!Number.isFinite(v))){
+ showError('averageResult','Please enter valid numbers separated by commas or spaces.');return;
+ }
+ const sum=values.reduce((a,b)=>a+b,0);
+ const avg=sum/values.length;
+ showError('averageResult','Count: '+values.length+' | Sum: '+sum+' | Average: '+avg.toLocaleString('en-US',{maximumFractionDigits:6}));
+}
+
+function clearCalc(ids,resultId){
+ ids.forEach(id=>document.getElementById(id).value='');
+ showError(resultId,'Your result will appear here.');
+}
+</script>
+
+</body>
+</html>
