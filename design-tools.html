@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Design Tools - Color Picker & Gradient Generator | ToolNest</title>
+<meta name="description" content="Use free online design tools to pick colors, convert HEX and RGB, create beautiful gradients, and generate color palettes. Fast, simple and browser-based.">
+<meta name="keywords" content="online color picker, HEX to RGB, RGB to HEX, gradient generator, color palette generator, free design tools">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/design-tools.html">
+<meta property="og:title" content="Free Online Design Tools | ToolNest">
+<meta property="og:description" content="Pick colors, convert color codes and create beautiful gradients with free online design tools.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f8fc;color:#172033;line-height:1.6}
+header{background:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0000000a}
+.logo{font-size:24px;font-weight:bold;color:#2563eb;text-decoration:none}
+nav a{margin-left:15px;color:#334155;text-decoration:none;font-size:14px}
+.hero{padding:55px 20px;text-align:center;color:white;background:linear-gradient(120deg,#1e3a8a,#6366f1)}
+.hero h1{font-size:34px;margin:0 0 10px}
+.hero p{max-width:650px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:30px auto;padding:0 16px}
+.tool{background:white;padding:24px;margin:20px 0;border-radius:16px;box-shadow:0 5px 22px #00000008}
+.tool h2{margin-top:0;color:#1e3a8a;font-size:22px}
+input,button{font:inherit}
+input[type=text],input[type=number]{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;margin:7px 0 12px}
+input[type=color]{width:100%;height:55px;border:0;cursor:pointer}
+button{background:#2563eb;color:white;border:0;padding:11px 17px;border-radius:8px;cursor:pointer;margin:5px 4px 5px 0}
+button:hover{background:#1d4ed8}
+.result{background:#eff6ff;padding:12px;border-radius:8px;margin-top:12px;overflow-wrap:anywhere}
+.gradient{height:120px;border-radius:12px;margin:15px 0;border:1px solid #ddd}
+.palette{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.swatch{flex:1;min-width:75px;height:90px;border-radius:9px;display:flex;align-items:end;justify-content:center;padding:6px;color:white;text-shadow:0 1px 4px #000;font-size:12px}
+footer{text-align:center;padding:30px;background:#111827;color:#cbd5e1;margin-top:40px}
+footer a{color:#bfdbfe;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}nav a{margin-left:7px;font-size:12px}.tool{padding:17px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="image-tools.html">Image Tools</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Design Tools</h1>
+<p>Choose colors, convert color codes, create gradients and build beautiful color palettes with simple free tools.</p>
+</section>
+
+<main class="container">
+<section class="tool">
+<h2>1. Online Color Picker</h2>
+<p>Select a color and instantly get its HEX and RGB values.</p>
+<input type="color" id="picker" value="#2563eb" oninput="showColor()">
+<div class="result" id="colorResult">HEX: #2563EB | RGB: 37, 99, 235</div>
+<button onclick="copyText(document.getElementById('colorResult').innerText)">Copy Color Codes</button>
+</section>
+
+<section class="tool">
+<h2>2. HEX to RGB Converter</h2>
+<p>Convert a HEX color code into RGB format.</p>
+<input type="text" id="hexInput" placeholder="Example: #2563eb">
+<button onclick="hexToRgb()">Convert to RGB</button>
+<div class="result" id="hexResult">Your RGB value will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>3. RGB to HEX Converter</h2>
+<p>Convert red, green and blue values into a HEX color code.</p>
+<label>Red (0–255)</label>
+<input type="number" id="red" min="0" max="255" value="37">
+<label>Green (0–255)</label>
+<input type="number" id="green" min="0" max="255" value="99">
+<label>Blue (0–255)</label>
+<input type="number" id="blue" min="0" max="255" value="235">
+<button onclick="rgbToHex()">Convert to HEX</button>
+<div class="result" id="rgbResult">Your HEX value will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>4. CSS Gradient Generator</h2>
+<p>Create a custom two-color gradient and copy its CSS code.</p>
+<label>First color</label>
+<input type="color" id="grad1" value="#2563eb">
+<label>Second color</label>
+<input type="color" id="grad2" value="#9333ea">
+<label>Gradient direction</label>
+<select id="direction" style="width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px">
+<option value="to right">Left to Right</option>
+<option value="to left">Right to Left</option>
+<option value="to bottom">Top to Bottom</option>
+<option value="to bottom right">Diagonal</option>
+</select>
+<div class="gradient" id="gradientPreview"></div>
+<div class="result" id="gradientCode"></div>
+<button onclick="makeGradient()">Update Gradient</button>
+<button onclick="copyText(document.getElementById('gradientCode').innerText)">Copy CSS</button>
+</section>
+
+<section class="tool">
+<h2>5. Random Color Palette Generator</h2>
+<p>Generate five random colors for your website, graphic or creative project.</p>
+<button onclick="makePalette()">Generate New Palette</button>
+<div class="palette" id="palette"></div>
+</section>
+
+<section class="tool">
+<h2>Why Use ToolNest Design Tools?</h2>
+<p>ToolNest provides simple browser-based color utilities for designers, developers, students and content creators. Convert color codes, preview gradients and discover color combinations without installing software.</p>
+<ul>
+<li>Free and easy to use.</li>
+<li>Works on mobile phones, tablets and computers.</li>
+<li>No account or registration required.</li>
+<li>Color conversions happen directly in your browser.</li>
+</ul>
+</section>
+
+<section class="tool">
+<h2>Frequently Asked Questions</h2>
+<h3>What is a HEX color code?</h3>
+<p>A HEX color code is a six-digit code used to represent colors in web design, such as #2563EB.</p>
+<h3>What is RGB?</h3>
+<p>RGB represents a color using red, green and blue values ranging from 0 to 255.</p>
+<h3>Can I use these tools on my phone?</h3>
+<p>Yes. These design tools are responsive and work on modern mobile browsers.</p>
+<h3>Are my color choices uploaded?</h3>
+<p>No. These tools process your color selections locally in your browser.</p>
+</section>
+</main>
+
+<footer>
+<p>ToolNest - Free Online Tools for Everyone</p>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+<p>© 2026 ToolNest. All rights reserved.</p>
+</footer>
+
+<script>
+function showColor(){
+let c=document.getElementById('picker').value;
+let r=parseInt(c.slice(1,3),16),g=parseInt(c.slice(3,5),16),b=parseInt(c.slice(5,7),16);
+document.getElementById('colorResult').innerText=`HEX: ${c.toUpperCase()} | RGB: ${r}, ${g}, ${b}`;
+}
+function hexToRgb(){
+let h=document.getElementById('hexInput').value.trim().replace('#','');
+if(!/^[0-9a-fA-F]{6}$/.test(h)){
+document.getElementById('hexResult').innerText='Please enter a valid 6-digit HEX code.';
+return;
+}
+let r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
+document.getElementById('hexResult').innerText=`RGB(${r}, ${g}, ${b})`;
+}
+function rgbToHex(){
+let ids=['red','green','blue'];
+let vals=ids.map(id=>Number(document.getElementById(id).value));
+if(vals.some((v,i)=>document.getElementById(ids[i]).value===''||!Number.isInteger(v)||v<0||v>255)){
+document.getElementById('rgbResult').innerText='Enter whole numbers from 0 to 255 for all three colors.';
+return;
+}
+let h='#'+vals.map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
+document.getElementById('rgbResult').innerText=h;
+}
+function makeGradient(){
+let a=document.getElementById('grad1').value,b=document.getElementById('grad2').value,d=document.getElementById('direction').value;
+let css=`background: linear-gradient(${d}, ${a}, ${b});`;
+document.getElementById('gradientPreview').style.background=`linear-gradient(${d}, ${a}, ${b})`;
+document.getElementById('gradientCode').innerText=css;
+}
+function makePalette(){
+let p=document.getElementById('palette');
+p.innerHTML='';
+for(let i=0;i<5;i++){
+let c='#'+Math.floor(Math.random()*16777215).toString(16).padStart(6,'0').toUpperCase();
+let s=document.createElement('div');
+s.className='swatch';s.style.background=c;s.textContent=c;
+s.title='Tap to copy '+c;s.onclick=()=>copyText(c);
+p.appendChild(s);
+}
+}
+function copyText(t){
+if(navigator.clipboard&&window.isSecureContext){
+navigator.clipboard.writeText(t).then(()=>alert('Copied!')).catch(()=>alert('Copy failed. Please copy manually.'));
+}else{
+let a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
+try{document.execCommand('copy');alert('Copied!')}catch(e){alert('Please copy manually.')}
+a.remove();
+}
+}
+makeGradient();
+makePalette();
+</script>
+</body>
+</html>
