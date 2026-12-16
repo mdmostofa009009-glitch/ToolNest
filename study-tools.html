@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free Online Study Tools - Reading Time, Study Planner & Exam Countdown | ToolNest</title>
+<meta name="description" content="Use free online study tools from ToolNest. Calculate reading time, plan study sessions, organize notes and count down to exams. Simple and mobile-friendly.">
+<meta name="keywords" content="free study tools, reading time calculator, study planner, exam countdown, online notes organizer, student tools">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/study-tools.html">
+
+<meta property="og:title" content="Free Online Study Tools | ToolNest">
+<meta property="og:description" content="Free reading time calculator, study planner, notes organizer and exam countdown.">
+<meta property="og:type" content="website">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#172033;line-height:1.65}
+a{text-decoration:none;color:inherit}
+header{background:#fff;border-bottom:1px solid #e5e7eb;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:800;color:#2563eb}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+nav a:hover{color:#2563eb}
+.hero{background:linear-gradient(120deg,#1e3a8a,#6366f1);color:white;text-align:center;padding:55px 18px}
+.hero h1{font-size:34px;line-height:1.3;margin-bottom:12px}
+.hero p{max-width:700px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:35px auto;padding:0 16px}
+.intro{text-align:center;margin-bottom:25px}
+.intro h2{font-size:27px;margin-bottom:8px}
+.tool{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:20px 0;box-shadow:0 4px 15px #0f172a08}
+.tool h2{font-size:22px;color:#1e3a8a;margin-bottom:7px}
+.tool p{color:#64748b;margin-bottom:14px}
+label{display:block;font-weight:600;margin-top:12px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;margin-top:6px;background:white}
+textarea{min-height:130px;resize:vertical}
+button{border:0;border-radius:8px;padding:12px 18px;background:#2563eb;color:white;font-weight:600;cursor:pointer;margin:12px 5px 0 0}
+button:hover{background:#1d4ed8}
+.secondary{background:#475569}
+.result{background:#eff6ff;border:1px solid #bfdbfe;border-radius:9px;padding:14px;margin-top:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.info{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:22px;margin:20px 0}
+.info h2{color:#1e3a8a;margin-bottom:12px}
+.info h3{margin-top:13px;margin-bottom:5px}
+.faq{border-bottom:1px solid #e5e7eb;padding:14px 0}
+.faq h3{font-size:17px;margin-bottom:5px}
+.note{font-size:13px;color:#64748b;margin-top:8px}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:28px 15px;margin-top:45px}
+footer a{color:#fff;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}header{padding:13px 4%}nav{gap:10px}.tool{padding:16px}}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebPage",
+ "name":"Free Online Study Tools",
+ "description":"Free reading time calculator, study planner, notes organizer and exam countdown.",
+ "url":"https://holy-grass-e5a0.mdmostofa009009.workers.dev/study-tools.html"
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="image-tools.html">Image Tools</a>
+<a href="pdf-tools.html">PDF Tools</a>
+<a href="ai-tools.html">Text Tools</a>
+<a href="calculators.html">Calculators</a>
+<a href="video-tools.html">Video Tools</a>
+<a href="study-tools.html">Study Tools</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Study Tools</h1>
+<p>Study smarter with simple online tools. Calculate reading time, plan study sessions, organize your notes and prepare for upcoming exams.</p>
+</section>
+
+<main class="container">
+
+<div class="intro">
+<h2>Helpful Tools for Students</h2>
+<p>Use these free browser-based study utilities for school, college, university and personal learning. No account or registration required.</p>
+</div>
+
+<section class="tool">
+<h2>1. Reading Time Calculator</h2>
+<p>Estimate how long it may take to read an article, chapter or study note.</p>
+
+<label for="readingText">Paste Your Text</label>
+<textarea id="readingText" placeholder="Paste your article, notes or reading material here..." oninput="updateWordCount()"></textarea>
+
+<div class="result" id="readingWords">Word Count: 0</div>
+
+<label for="readingSpeed">Reading Speed (Words Per Minute)</label>
+<input type="number" id="readingSpeed" value="200" min="1" step="1">
+
+<button onclick="calculateReading()">Calculate Reading Time</button>
+<button class="secondary" onclick="clearReading()">Clear</button>
+
+<div class="result" id="readingResult" aria-live="polite">Estimated reading time will appear here.</div>
+<p class="note">Reading time is an estimate. Actual speed depends on reading difficulty and individual habits.</p>
+</section>
+
+<section class="tool">
+<h2>2. Study Time Planner</h2>
+<p>Calculate how much time you can spend on each subject during a study session.</p>
+
+<label for="studySubjects">Subjects or Topics (one per line)</label>
+<textarea id="studySubjects" placeholder="Mathematics&#10;English&#10;Science&#10;History"></textarea>
+
+<label for="studyMinutes">Total Study Time (Minutes)</label>
+<input type="number" id="studyMinutes" min="1" step="1" placeholder="Example: 120">
+
+<button onclick="createStudyPlan()">Create Study Plan</button>
+<button class="secondary" onclick="clearStudyPlan()">Clear</button>
+
+<div class="result" id="studyResult" aria-live="polite">Your study plan will appear here.</div>
+<button onclick="copyText('studyResult')">Copy Study Plan</button>
+</section>
+
+<section class="tool">
+<h2>3. Notes Organizer</h2>
+<p>Write, organize and save your study notes as a text file on your device.</p>
+
+<label for="noteTitle">Note Title</label>
+<input type="text" id="noteTitle" placeholder="Example: Biology Chapter 1">
+
+<label for="noteContent">Your Notes</label>
+<textarea id="noteContent" placeholder="Write your study notes here..."></textarea>
+
+<button onclick="downloadNotes()">Download Notes</button>
+<button class="secondary" onclick="copyText('noteContent')">Copy Notes</button>
+<button class="secondary" onclick="clearNotes()">Clear Notes</button>
+<p class="note">Notes are not automatically stored on a server. Download your file to keep a copy.</p>
+</section>
+
+<section class="tool">
+<h2>4. Exam Countdown Calculator</h2>
+<p>Find out how many days remain until your next exam or important deadline.</p>
+
+<label for="examName">Exam or Event Name</label>
+<input type="text" id="examName" placeholder="Example: Final Examination">
+
+<label for="examDate">Exam Date</label>
+<input type="date" id="examDate">
+
+<button onclick="calculateExam()">Calculate Countdown</button>
+<button class="secondary" onclick="clearExam()">Clear</button>
+
+<div class="result" id="examResult" aria-live="polite">Your exam countdown will appear here.</div>
+</section>
+
+<section class="info">
+<h2>Why Use ToolNest Study Tools?</h2>
+
+<h3>Free and Easy</h3>
+<p>Use the study tools without paying for a subscription or creating an account.</p>
+
+<h3>Useful for Everyday Learning</h3>
+<p>Estimate reading time, divide study sessions, organize notes and prepare for exam dates.</p>
+
+<h3>Mobile Friendly</h3>
+<p>Use ToolNest on smartphones, tablets and desktop computers.</p>
+
+<h3>Browser Based</h3>
+<p>Your text calculations happen locally in your browser. Notes can be downloaded to your device.</p>
+</section>
+
+<section class="info">
+<h2>How to Use These Study Tools</h2>
+
+<h3>Reading Time Calculator</h3>
+<p>Paste your text and enter your reading speed. The calculator estimates the time needed to read the text.</p>
+
+<h3>Study Time Planner</h3>
+<p>Enter your subjects and total study time. The planner divides the available time equally between the listed subjects.</p>
+
+<h3>Notes Organizer</h3>
+<p>Write a title and your notes, then download them as a text file for future reference.</p>
+
+<h3>Exam Countdown</h3>
+<p>Enter your exam name and date to see how many calendar days remain.</p>
+</section>
+
+<section class="info">
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+<h3>Are ToolNest study tools free?</h3>
+<p>Yes. These study utilities are free to use without registration.</p>
+</div>
+
+<div class="faq">
+<h3>How is reading time calculated?</h3>
+<p>The estimated reading time is calculated by dividing the number of words by your selected reading speed.</p>
+</div>
+
+<div class="faq">
+<h3>Can I save my study notes?</h3>
+<p>Yes. Use the Download Notes button to save your notes as a text file on your device.</p>
+</div>
+
+<div class="faq">
+<h3>How does the exam countdown work?</h3>
+<p>It compares your selected exam date with today's date and calculates the remaining calendar days.</p>
+</div>
+
+<div class="faq">
+<h3>Do I need an account?</h3>
+<p>No account or registration is required to use these tools.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 ToolNest. Free Online Tools for Everyone.</p>
+<p style="margin-top:10px">
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+</p>
+</footer>
+
+<script>
+function updateWordCount(){
+ const text=document.getElementById('readingText').value.trim();
+ const count=text?text.split(/\s+/).length:0;
+ document.getElementById('readingWords').textContent='Word Count: '+count;
+}
+
+function calculateReading(){
+ const text=document.getElementById('readingText').value.trim();
+ const speed=Number(document.getElementById('readingSpeed').value);
+ const result=document.getElementById('readingResult');
+
+ if(!text){result.textContent='Please paste some text first.';return;}
+ if(!Number.isInteger(speed)||speed<=0){result.textContent='Please enter a valid reading speed.';return;}
+
+ const words=text.split(/\s+/).length;
+ const minutes=words/speed;
+ const totalSeconds=Math.ceil(minutes*60);
+ const mins=Math.floor(totalSeconds/60);
+ const seconds=totalSeconds%60;
+
+ result.textContent='Estimated Reading Time: '+mins+' min '+seconds+' sec'+
+ '\nTotal Words: '+words+
+ '\nReading Speed: '+speed+' words per minute';
+}
+
+function clearReading(){
+ document.getElementById('readingText').value='';
+ document.getElementById('readingSpeed').value='200';
+ document.getElementById('readingResult').textContent='Estimated reading time will appear here.';
+ updateWordCount();
+}
+
+function createStudyPlan(){
+ const subjects=document.getElementById('studySubjects').value.split('\n').map(s=>s.trim()).filter(Boolean);
+ const total=Number(document.getElementById('studyMinutes').value);
+ const result=document.getElementById('studyResult');
+
+ if(!subjects.length){result.textContent='Please enter at least one subject.';return;}
+ if(!Number.isInteger(total)||total<=0){result.textContent='Please enter a valid total study time in minutes.';return;}
+
+ const base=Math.floor(total/subjects.length);
+ const remainder=total%subjects.length;
+
+ let output='YOUR STUDY PLAN\n\n';
+ subjects.forEach((subject,index)=>{
+ const minutes=base+(index<remainder?1:0);
+ output+=(index+1)+'. '+subject+' — '+minutes+' minutes\n';
+ });
+ output+='\nTotal Study Time: '+total+' minutes';
+ result.textContent=output;
+}
+
+function clearStudyPlan(){
+ document.getElementById('studySubjects').value='';
+ document.getElementById('studyMinutes').value='';
+ document.getElementById('studyResult').textContent='Your study plan will appear here.';
+}
+
+function downloadNotes(){
+ const title=document.getElementById('noteTitle').value.trim()||'My Study Notes';
+ const content=document.getElementById('noteContent').value;
+ if(!content.trim()){alert('Please write some notes first.');return;}
+
+ const blob=new Blob([title+'\n\n'+content],{type:'text/plain;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download=title.replace(/[^a-z0-9-_ ]/gi,'').trim().replace(/\s+/g,'-')+'.txt';
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
+function copyText(id){
+ const el=document.getElementById(id);
+ const text=el.value!==undefined?el.value:el.textContent;
+ if(!text.trim()||text.includes('will appear here')){alert('There is no content to copy.');return;}
+
+ if(navigator.clipboard&&window.isSecureContext){
+ navigator.clipboard.writeText(text).then(()=>alert('Copied successfully!')).catch(()=>fallbackCopy(text));
+ }else{fallbackCopy(text);}
+}
+
+function fallbackCopy(text){
+ const area=document.createElement('textarea');
+ area.value=text;
+ document.body.appendChild(area);
+ area.select();
+ try{document.execCommand('copy');alert('Copied successfully!');}
+ catch(e){alert('Copy failed. Please copy manually.');}
+ area.remove();
+}
+
+function clearNotes(){
+ document.getElementById('noteTitle').value='';
+ document.getElementById('noteContent').value='';
+}
+
+function calculateExam(){
+ const name=document.getElementById('examName').value.trim()||'Your Exam';
+ const dateValue=document.getElementById('examDate').value;
+ const result=document.getElementById('examResult');
+
+ if(!dateValue){result.textContent='Please select an exam date.';return;}
+
+ const selected=new Date(dateValue+'T00:00:00');
+ const now=new Date();
+ const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+ const days=Math.round((selected-today)/86400000);
+
+ if(days<0){
+ result.textContent=name+' was '+Math.abs(days)+' days ago.';
+ }else if(days===0){
+ result.textContent=name+' is today!';
+ }else{
+ result.textContent=name+' is in '+days+' days.';
+ }
+}
+
+function clearExam(){
+ document.getElementById('examName').value='';
+ document.getElementById('examDate').value='';
+ document.getElementById('examResult').textContent='Your exam countdown will appear here.';
+}
+</script>
+
+</body>
+</html>
