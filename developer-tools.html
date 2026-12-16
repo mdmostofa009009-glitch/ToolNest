@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Developer Tools Online - JSON, Base64 & URL Encoder | ToolNest</title>
+<meta name="description" content="Use free online developer tools to format and validate JSON, encode and decode Base64, convert URLs, encode HTML entities and convert text to binary.">
+<meta name="keywords" content="JSON formatter, JSON validator, Base64 encoder, Base64 decoder, URL encoder, URL decoder, HTML encoder, developer tools">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/developer-tools.html">
+<meta property="og:title" content="Free Online Developer Tools | ToolNest">
+<meta property="og:description" content="Free browser-based JSON, Base64, URL and HTML encoding tools for developers.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f8fc;color:#172033;line-height:1.6}
+header{background:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0000000a}
+.logo{font-size:24px;font-weight:bold;color:#2563eb;text-decoration:none}
+nav a{margin-left:15px;color:#334155;text-decoration:none;font-size:14px}
+.hero{padding:55px 20px;text-align:center;color:white;background:linear-gradient(120deg,#1e3a8a,#6366f1)}
+.hero h1{font-size:34px;margin:0 0 10px}
+.hero p{max-width:680px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:30px auto;padding:0 16px}
+.tool{background:white;padding:24px;margin:20px 0;border-radius:16px;box-shadow:0 5px 22px #00000008}
+.tool h2{margin-top:0;color:#1e3a8a;font-size:22px}
+textarea{width:100%;min-height:130px;padding:13px;border:1px solid #cbd5e1;border-radius:9px;font:14px monospace;resize:vertical;margin:8px 0}
+button{background:#2563eb;color:white;border:0;padding:11px 17px;border-radius:8px;cursor:pointer;margin:5px 4px 5px 0}
+button:hover{background:#1d4ed8}
+.result{background:#eff6ff;padding:13px;border-radius:8px;margin-top:12px;overflow-wrap:anywhere;white-space:pre-wrap;font-family:monospace;font-size:14px}
+.status{font-weight:bold;margin-top:10px}
+footer{text-align:center;padding:30px;background:#111827;color:#cbd5e1;margin-top:40px}
+footer a{color:#bfdbfe;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}nav a{margin-left:7px;font-size:12px}.tool{padding:17px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="study-tools.html">Study Tools</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Developer Tools</h1>
+<p>Format JSON, encode text, convert URLs and work with common developer utilities directly in your browser.</p>
+</section>
+
+<main class="container">
+
+<section class="tool">
+<h2>1. JSON Formatter & Validator</h2>
+<p>Format JSON data and check whether your JSON syntax is valid.</p>
+<textarea id="jsonInput" placeholder='Paste JSON here, e.g. {"name":"ToolNest","free":true}'></textarea>
+<button onclick="formatJSON()">Format JSON</button>
+<button onclick="minifyJSON()">Minify JSON</button>
+<button onclick="clearTool('jsonInput','jsonResult','jsonStatus')">Clear</button>
+<div class="status" id="jsonStatus"></div>
+<div class="result" id="jsonResult">Formatted JSON will appear here.</div>
+<button onclick="copyResult('jsonResult')">Copy Result</button>
+</section>
+
+<section class="tool">
+<h2>2. Base64 Encoder & Decoder</h2>
+<p>Encode normal text into Base64 or decode Base64 back into readable text. Supports Unicode text.</p>
+<textarea id="baseInput" placeholder="Enter text or Base64 data"></textarea>
+<button onclick="baseEncode()">Encode to Base64</button>
+<button onclick="baseDecode()">Decode Base64</button>
+<button onclick="clearTool('baseInput','baseResult')">Clear</button>
+<div class="result" id="baseResult">Your result will appear here.</div>
+<button onclick="copyResult('baseResult')">Copy Result</button>
+</section>
+
+<section class="tool">
+<h2>3. URL Encoder & Decoder</h2>
+<p>Encode special characters for URLs or decode URL-encoded text.</p>
+<textarea id="urlInput" placeholder="Enter text or encoded URL"></textarea>
+<button onclick="urlEncode()">Encode URL</button>
+<button onclick="urlDecode()">Decode URL</button>
+<button onclick="clearTool('urlInput','urlResult')">Clear</button>
+<div class="result" id="urlResult">Your result will appear here.</div>
+<button onclick="copyResult('urlResult')">Copy Result</button>
+</section>
+
+<section class="tool">
+<h2>4. HTML Entity Encoder & Decoder</h2>
+<p>Convert special HTML characters into entities or decode HTML entities into normal text.</p>
+<textarea id="htmlInput" placeholder='Example: <h1>Hello & welcome</h1>'></textarea>
+<button onclick="htmlEncode()">Encode HTML</button>
+<button onclick="htmlDecode()">Decode HTML</button>
+<button onclick="clearTool('htmlInput','htmlResult')">Clear</button>
+<div class="result" id="htmlResult">Your result will appear here.</div>
+<button onclick="copyResult('htmlResult')">Copy Result</button>
+</section>
+
+<section class="tool">
+<h2>5. Text to Binary Converter</h2>
+<p>Convert text into binary bytes or convert valid binary bytes back into text.</p>
+<textarea id="binaryInput" placeholder="Enter text or binary bytes separated by spaces"></textarea>
+<button onclick="textToBinary()">Text to Binary</button>
+<button onclick="binaryToText()">Binary to Text</button>
+<button onclick="clearTool('binaryInput','binaryResult')">Clear</button>
+<div class="result" id="binaryResult">Your result will appear here.</div>
+<button onclick="copyResult('binaryResult')">Copy Result</button>
+</section>
+
+<section class="tool">
+<h2>Why Use ToolNest Developer Tools?</h2>
+<p>Developers often need quick utilities for testing, formatting and converting data. ToolNest brings common tasks together in one simple page without requiring software installation.</p>
+<ul>
+<li>Useful for developers, students and web designers.</li>
+<li>Works on modern mobile and desktop browsers.</li>
+<li>No account or registration required.</li>
+<li>Most operations happen locally in your browser.</li>
+</ul>
+</section>
+
+<section class="tool">
+<h2>Frequently Asked Questions</h2>
+<h3>What does a JSON formatter do?</h3>
+<p>A JSON formatter organizes JSON data with readable indentation and checks whether the syntax is valid.</p>
+<h3>Is Base64 encryption?</h3>
+<p>No. Base64 is an encoding method, not encryption. Do not use it to protect passwords or confidential information.</p>
+<h3>What is URL encoding?</h3>
+<p>URL encoding converts characters into a format that can safely appear inside a URL.</p>
+<h3>Are my inputs uploaded?</h3>
+<p>No. These tools process the text in your browser. Avoid pasting sensitive credentials into any online tool.</p>
+</section>
+
+</main>
+
+<footer>
+<p>ToolNest - Free Online Tools for Everyone</p>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+<p>© 2026 ToolNest. All rights reserved.</p>
+</footer>
+
+<script>
+function val(id){return document.getElementById(id).value}
+function show(id,text){document.getElementById(id).textContent=text}
+function formatJSON(){
+try{
+let data=JSON.parse(val('jsonInput'));
+show('jsonResult',JSON.stringify(data,null,2));
+show('jsonStatus','✓ Valid JSON');
+}catch(e){
+show('jsonResult','');
+show('jsonStatus','✕ Invalid JSON: '+e.message);
+}
+}
+function minifyJSON(){
+try{
+let data=JSON.parse(val('jsonInput'));
+show('jsonResult',JSON.stringify(data));
+show('jsonStatus','✓ Valid JSON - Minified');
+}catch(e){
+show('jsonResult','');
+show('jsonStatus','✕ Invalid JSON: '+e.message);
+}
+}
+function baseEncode(){
+try{
+let bytes=new TextEncoder().encode(val('baseInput'));
+let binary=Array.from(bytes,b=>String.fromCharCode(b)).join('');
+show('baseResult',btoa(binary));
+}catch(e){show('baseResult','Unable to encode this input.')}
+}
+function baseDecode(){
+try{
+let binary=atob(val('baseInput').trim());
+let bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
+show('baseResult',new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+}catch(e){show('baseResult','Invalid Base64 data or unsupported text encoding.')}
+}
+function urlEncode(){
+show('urlResult',encodeURIComponent(val('urlInput')));
+}
+function urlDecode(){
+try{show('urlResult',decodeURIComponent(val('urlInput')))}
+catch(e){show('urlResult','Invalid URL-encoded text.')}
+}
+function htmlEncode(){
+let d=document.createElement('div');
+d.textContent=val('htmlInput');
+show('htmlResult',d.innerHTML);
+}
+function htmlDecode(){
+let d=document.createElement('textarea');
+d.innerHTML=val('htmlInput');
+show('htmlResult',d.value);
+}
+function textToBinary(){
+let bytes=new TextEncoder().encode(val('binaryInput'));
+show('binaryResult',Array.from(bytes,b=>b.toString(2).padStart(8,'0')).join(' '));
+}
+function binaryToText(){
+let input=val('binaryInput').trim();
+if(!input){show('binaryResult','Please enter binary bytes.');return}
+let parts=input.split(/\s+/);
+if(parts.some(x=>!/^[01]{8}$/.test(x))){
+show('binaryResult','Enter valid 8-bit binary bytes separated by spaces.');
+return;
+}
+try{
+let bytes=Uint8Array.from(parts,x=>parseInt(x,2));
+show('binaryResult',new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+}catch(e){show('binaryResult','Invalid binary text encoding.')}
+}
+function clearTool(input,result,status){
+document.getElementById(input).value='';
+show(result,'Your result will appear here.');
+if(status)show(status,'');
+}
+function copyResult(id){
+let t=document.getElementById(id).textContent;
+if(navigator.clipboard&&window.isSecureContext){
+navigator.clipboard.writeText(t).then(()=>alert('Copied!')).catch(()=>alert('Copy failed. Please copy manually.'));
+}else{
+let a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
+try{document.execCommand('copy');alert('Copied!')}catch(e){alert('Please copy manually.')}
+a.remove();
+}
+}
+</script>
+</body>
+</html>
