@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free Online Video Tools - Video Info, Ratio & Size Estimator | ToolNest</title>
+<meta name="description" content="Use free online video tools to inspect video file information, calculate aspect ratios and estimate video file sizes. Simple browser-based tools for creators.">
+<meta name="keywords" content="free video tools, video file information, video aspect ratio calculator, video size estimator, online video tools">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/video-tools.html">
+
+<meta property="og:title" content="Free Online Video Tools | ToolNest">
+<meta property="og:description" content="Check video information, calculate aspect ratios and estimate video sizes for free.">
+<meta property="og:type" content="website">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#172033;line-height:1.65}
+a{text-decoration:none;color:inherit}
+header{background:#fff;border-bottom:1px solid #e5e7eb;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:800;color:#2563eb}
+nav{display:flex;gap:15px;flex-wrap:wrap;font-size:14px}
+nav a:hover{color:#2563eb}
+.hero{background:linear-gradient(120deg,#1e3a8a,#6366f1);color:white;text-align:center;padding:55px 18px}
+.hero h1{font-size:34px;line-height:1.3;margin-bottom:12px}
+.hero p{max-width:700px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:35px auto;padding:0 16px}
+.intro{text-align:center;margin-bottom:25px}
+.intro h2{font-size:27px;margin-bottom:8px}
+.tool{background:white;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:20px 0;box-shadow:0 4px 15px #0f172a08}
+.tool h2{font-size:22px;color:#1e3a8a;margin-bottom:7px}
+.tool p{color:#64748b;margin-bottom:14px}
+label{display:block;font-weight:600;margin-top:12px}
+input,select{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;margin-top:6px;background:white}
+input[type=file]{background:#f8fafc}
+button{border:0;border-radius:8px;padding:12px 18px;background:#2563eb;color:white;font-weight:600;cursor:pointer;margin-top:14px}
+button:hover{background:#1d4ed8}
+.secondary{background:#475569;margin-left:5px}
+.result{background:#eff6ff;border:1px solid #bfdbfe;border-radius:9px;padding:14px;margin-top:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.video-preview{width:100%;max-height:350px;background:#111827;border-radius:10px;margin-top:12px}
+.info{background:white;border:1px solid #e5e7eb;border-radius:12px;padding:22px;margin:20px 0}
+.info h2{color:#1e3a8a;margin-bottom:12px}
+.info h3{margin-top:13px;margin-bottom:5px}
+.faq{border-bottom:1px solid #e5e7eb;padding:14px 0}
+.faq h3{font-size:17px;margin-bottom:5px}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:28px 15px;margin-top:45px}
+footer a{color:white;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}header{padding:13px 4%}nav{gap:10px}.tool{padding:16px}}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebPage",
+ "name":"Free Online Video Tools",
+ "description":"Free video information, aspect ratio and file size estimation tools.",
+ "url":"https://holy-grass-e5a0.mdmostofa009009.workers.dev/video-tools.html"
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="image-tools.html">Image Tools</a>
+<a href="pdf-tools.html">PDF Tools</a>
+<a href="ai-tools.html">Text Tools</a>
+<a href="calculators.html">Calculators</a>
+<a href="video-tools.html">Video Tools</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Video Tools</h1>
+<p>Explore simple video utilities to inspect video files, calculate aspect ratios and estimate file sizes. Useful for video creators and everyday users.</p>
+</section>
+
+<main class="container">
+
+<div class="intro">
+<h2>Simple Tools for Video Creators</h2>
+<p>Use these free browser-based utilities to understand your video files and plan video dimensions and storage needs.</p>
+</div>
+
+<section class="tool">
+<h2>1. Video File Information Checker</h2>
+<p>Select a video file to inspect its name, format, size, dimensions and duration when supported by your browser.</p>
+
+<label for="videoFile">Choose a video file</label>
+<input type="file" id="videoFile" accept="video/*" onchange="inspectVideo()">
+
+<video id="videoPreview" class="video-preview" controls hidden></video>
+<div class="result" id="videoInfo" aria-live="polite">Video information will appear here.</div>
+<button class="secondary" onclick="clearVideo()">Clear Video</button>
+</section>
+
+<section class="tool">
+<h2>2. Video Aspect Ratio Calculator</h2>
+<p>Calculate the aspect ratio of your video using its width and height.</p>
+
+<label for="videoWidth">Video Width (pixels)</label>
+<input type="number" id="videoWidth" min="1" step="1" placeholder="Example: 1920">
+
+<label for="videoHeight">Video Height (pixels)</label>
+<input type="number" id="videoHeight" min="1" step="1" placeholder="Example: 1080">
+
+<button onclick="calculateRatio()">Calculate Aspect Ratio</button>
+<button class="secondary" onclick="clearFields(['videoWidth','videoHeight'],'ratioResult')">Clear</button>
+
+<div class="result" id="ratioResult" aria-live="polite">Your aspect ratio will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>3. Video File Size Estimator</h2>
+<p>Estimate video file size using bitrate and duration. The result is an estimate, not an actual compressed file size.</p>
+
+<label for="bitrate">Video Bitrate (Mbps)</label>
+<input type="number" id="bitrate" min="0.001" step="any" placeholder="Example: 8">
+
+<label for="duration">Video Duration (Minutes)</label>
+<input type="number" id="duration" min="0.001" step="any" placeholder="Example: 5">
+
+<label for="audioBitrate">Audio Bitrate (kbps)</label>
+<input type="number" id="audioBitrate" min="0" step="any" value="128">
+
+<button onclick="estimateSize()">Estimate Video Size</button>
+<button class="secondary" onclick="clearFields(['bitrate','duration','audioBitrate'],'sizeResult')">Clear</button>
+
+<div class="result" id="sizeResult" aria-live="polite">Estimated file size will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>4. Common Video Dimensions Reference</h2>
+<p>Explore commonly used video resolutions and their aspect ratios.</p>
+
+<div class="result">
+SD: 640 × 480 (4:3)
+HD: 1280 × 720 (16:9)
+Full HD: 1920 × 1080 (16:9)
+QHD: 2560 × 1440 (16:9)
+4K UHD: 3840 × 2160 (16:9)
+Vertical Full HD: 1080 × 1920 (9:16)
+Square: 1080 × 1080 (1:1)
+</div>
+</section>
+
+<section class="info">
+<h2>Why Use ToolNest Video Tools?</h2>
+<h3>Free and Simple</h3>
+<p>Use these utilities without a paid subscription or account.</p>
+<h3>Mobile Friendly</h3>
+<p>Access the page from a smartphone, tablet or desktop browser.</p>
+<h3>Browser Based</h3>
+<p>Video file information is read locally in your browser. Your selected video is not uploaded to a ToolNest video-processing server.</p>
+<h3>Useful for Creators</h3>
+<p>Check dimensions and estimate storage requirements before preparing videos for social media or other platforms.</p>
+</section>
+
+<section class="info">
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
+<h3>Are these video tools free?</h3>
+<p>Yes. All tools on this page are free to use.</p>
+</div>
+<div class="faq">
+<h3>Does ToolNest upload my video?</h3>
+<p>No. The video information checker reads the selected file in your browser. The video is not uploaded to a ToolNest processing server.</p>
+</div>
+<div class="faq">
+<h3>What is a video aspect ratio?</h3>
+<p>Aspect ratio describes the proportional relationship between video width and height, such as 16:9 or 9:16.</p>
+</div>
+<div class="faq">
+<h3>Is the video size estimator exact?</h3>
+<p>No. It provides an estimate based on the supplied video and audio bitrates and duration. Actual file sizes can vary.</p>
+</div>
+<div class="faq">
+<h3>Can I use these tools on a phone?</h3>
+<p>Yes. The page is designed to work on mobile and desktop browsers, although video metadata support can vary by browser.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 ToolNest. Free Online Tools for Everyone.</p>
+<p style="margin-top:10px">
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+</p>
+</footer>
+
+<script>
+let currentVideoURL=null;
+
+function inspectVideo(){
+ const file=document.getElementById('videoFile').files[0];
+ const info=document.getElementById('videoInfo');
+ const preview=document.getElementById('videoPreview');
+
+ if(!file)return;
+ if(!file.type.startsWith('video/')){
+ info.textContent='Please select a valid video file.';
+ return;
+ }
+
+ if(currentVideoURL)URL.revokeObjectURL(currentVideoURL);
+ currentVideoURL=URL.createObjectURL(file);
+ preview.src=currentVideoURL;
+ preview.hidden=false;
+
+ info.textContent='Reading video information...';
+
+ preview.onloadedmetadata=function(){
+ const size=(file.size/1024/1024).toFixed(2);
+ const duration=Number.isFinite(preview.duration)?preview.duration.toFixed(2)+' seconds':'Not available';
+
+ info.textContent=
+ 'File Name: '+file.name+
+ '\nFile Type: '+(file.type||'Not available')+
+ '\nFile Size: '+size+' MB'+
+ '\nVideo Width: '+preview.videoWidth+' pixels'+
+ '\nVideo Height: '+preview.videoHeight+' pixels'+
+ '\nDuration: '+duration;
+ };
+
+ preview.onerror=function(){
+ info.textContent='The browser could not read this video. Try another supported video file.';
+ };
+}
+
+function clearVideo(){
+ const preview=document.getElementById('videoPreview');
+ if(currentVideoURL)URL.revokeObjectURL(currentVideoURL);
+ currentVideoURL=null;
+ preview.pause();
+ preview.removeAttribute('src');
+ preview.load();
+ preview.hidden=true;
+ document.getElementById('videoFile').value='';
+ document.getElementById('videoInfo').textContent='Video information will appear here.';
+}
+
+function gcd(a,b){
+ while(b){const temp=b;b=a%b;a=temp;}
+ return a;
+}
+
+function calculateRatio(){
+ const w=Number(document.getElementById('videoWidth').value);
+ const h=Number(document.getElementById('videoHeight').value);
+ const out=document.getElementById('ratioResult');
+
+ if(!Number.isInteger(w)||!Number.isInteger(h)||w<=0||h<=0){
+ out.textContent='Please enter positive whole-number width and height values.';
+ return;
+ }
+
+ const d=gcd(w,h);
+ const rw=w/d, rh=h/d;
+ out.textContent='Aspect Ratio: '+rw+':'+rh+
+ '\nWidth: '+w+' pixels'+
+ '\nHeight: '+h+' pixels'+
+ '\nOrientation: '+(w>h?'Landscape':w<h?'Portrait':'Square');
+}
+
+function estimateSize(){
+ const bitrate=Number(document.getElementById('bitrate').value);
+ const minutes=Number(document.getElementById('duration').value);
+ const audio=Number(document.getElementById('audioBitrate').value);
+ const out=document.getElementById('sizeResult');
+
+ if(!document.getElementById('bitrate').value.trim()||
+ !document.getElementById('duration').value.trim()||
+ !document.getElementById('audioBitrate').value.trim()||
+ !Number.isFinite(bitrate)||!Number.isFinite(minutes)||!Number.isFinite(audio)||
+ bitrate<=0||minutes<=0||audio<0){
+ out.textContent='Please enter a valid video bitrate, duration and audio bitrate.';
+ return;
+ }
+
+ const totalMbps=bitrate+(audio/1000);
+ const megabytes=totalMbps*minutes*60/8;
+ const gb=megabytes/1000;
+
+ out.textContent='Estimated Video Size: '+megabytes.toFixed(2)+' MB'+
+ '\nEstimated Size in GB: '+gb.toFixed(3)+' GB'+
+ '\nCombined Bitrate: '+totalMbps.toFixed(3)+' Mbps'+
+ '\nNote: Actual file size may vary depending on encoding and container overhead.';
+}
+
+function clearFields(ids,resultId){
+ ids.forEach(id=>{
+ const element=document.getElementById(id);
+ if(id==='audioBitrate')element.value='128';
+ else element.value='';
+ });
+ document.getElementById(resultId).textContent='Your result will appear here.';
+}
+</script>
+
+</body>
+</html>
