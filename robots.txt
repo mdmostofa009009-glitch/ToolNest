@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://holy-grass-e5a0.mdmostofa009009.workers.dev/sitemap.xml
