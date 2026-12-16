@@ -5,236 +5,146 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Free Online Image Tools - Compressor, Resizer & Converter | ToolNest</title>
-<meta name="description" content="Use free online image tools from ToolNest to compress images, resize pictures and convert JPG, PNG and WEBP formats directly in your browser.">
-<meta name="keywords" content="free image compressor, image resizer online, JPG to PNG converter, PNG to WEBP, online image tools">
-<meta name="author" content="ToolNest">
+<title>Free Online Image Compressor, Resizer & Converter | ToolNest</title>
+<meta name="description" content="Compress images, resize pictures and convert JPG, PNG and WEBP online for free with ToolNest. Fast browser-based image tools.">
+<meta name="keywords" content="image compressor, image resizer, JPG to PNG, PNG to WEBP, free online image converter">
 <meta name="robots" content="index, follow">
-
+<meta name="author" content="ToolNest">
 <link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/image-tools.html">
 
-<meta property="og:type" content="website">
-<meta property="og:title" content="Free Online Image Tools - ToolNest">
-<meta property="og:description" content="Compress, resize and convert images online for free.">
-<meta property="og:url" content="https://holy-grass-e5a0.mdmostofa009009.workers.dev/image-tools.html">
-<meta property="og:site_name" content="ToolNest">
-
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Free Image Tools - ToolNest">
-<meta name="twitter:description" content="Free image compressor, resizer and converter.">
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,Helvetica,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.7}
-header{background:#fff;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:1px solid #e5e7eb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.7}
+header{background:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid #e5e7eb}
 .logo{font-size:25px;font-weight:800;color:#2563eb;text-decoration:none}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{font-size:14px;font-weight:600;color:#334155;text-decoration:none}
-nav a:hover{color:#2563eb}
-.hero{background:linear-gradient(120deg,#1e40af,#6366f1);padding:65px 20px;text-align:center;color:white}
-.hero h1{font-size:clamp(30px,5vw,46px);margin-bottom:12px}
-.hero p{max-width:700px;margin:auto;color:#e0e7ff}
-.container{max-width:1100px;margin:40px auto;padding:0 20px}
-.section-title{text-align:center;margin-bottom:25px}
-.section-title h2{font-size:29px;color:#1e40af}
-.section-title p{color:#64748b}
-.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.tool-card{background:white;border:1px solid #e5e7eb;padding:23px;border-radius:15px}
-.tool-card h3{color:#1e40af;margin:8px 0}
-.tool-card p{font-size:14px;color:#64748b}
-.tool-icon{font-size:30px}
-.badge{font-size:11px;color:#15803d;background:#dcfce7;padding:4px 8px;border-radius:20px;display:inline-block}
-.tool-box{background:white;padding:25px;border:1px solid #e5e7eb;border-radius:15px;margin-top:25px}
-.tool-box h2{color:#1e40af;margin-bottom:8px}
-.tool-box p{color:#64748b;margin-bottom:14px}
-input,select{padding:11px;border:1px solid #cbd5e1;border-radius:8px;max-width:100%;margin:8px 0}
-input[type=file]{width:100%;background:#f8fafc}
-input[type=number]{width:120px}
-label{display:block;font-weight:600;margin-top:12px}
-button{background:#2563eb;color:white;padding:11px 18px;border:0;border-radius:8px;cursor:pointer;font-weight:bold;margin:8px 5px 8px 0}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:#334155;text-decoration:none;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#1e40af,#6366f1);padding:55px 18px;text-align:center;color:white}
+.hero h1{font-size:clamp(29px,5vw,44px);margin-bottom:10px}
+.hero p{max-width:650px;margin:auto;color:#e0e7ff}
+.container{max-width:1050px;margin:35px auto;padding:0 16px}
+.heading{text-align:center;margin-bottom:22px}
+.heading h2{color:#1e40af;font-size:27px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card,.tool{background:white;border:1px solid #e2e8f0;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{color:#1e40af;margin:7px 0}
+.card p,.tool p{color:#64748b;font-size:14px}
+.icon{font-size:30px}
+.tool h2{color:#1e40af;margin-bottom:6px;font-size:22px}
+label{display:block;font-weight:bold;margin-top:13px}
+input,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;margin:7px 0;font-size:15px}
+input[type=checkbox],input[type=range]{width:auto}
+input[type=range]{width:100%}
+button{background:#2563eb;color:white;border:0;padding:12px 18px;border-radius:8px;font-weight:bold;cursor:pointer;margin:9px 5px 5px 0}
 button:hover{background:#1d4ed8}
 button:disabled{opacity:.5;cursor:not-allowed}
-.preview{max-width:100%;max-height:300px;display:block;margin:15px auto;border-radius:10px;object-fit:contain}
-.result{background:#f1f5ff;padding:15px;border-radius:9px;margin-top:12px;color:#334155;overflow-wrap:anywhere}
-.info{background:#eef2ff;padding:22px;border-radius:12px;margin-top:30px}
-.info h2{color:#1e40af;margin-bottom:10px}
-.info p{color:#475569;margin-bottom:10px}
-.faq{background:white;border:1px solid #e5e7eb;padding:20px;border-radius:12px;margin-top:15px}
-.faq h3{color:#1e40af;margin-bottom:5px}
-footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px 15px;margin-top:55px}
-footer a{color:#cbd5e1;text-decoration:none;margin:0 9px;font-size:14px}
-footer p{font-size:13px;margin-top:15px}
+.result{background:#eff6ff;padding:13px;border-radius:8px;margin-top:12px;white-space:pre-line;overflow-wrap:anywhere}
+.preview{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:15px auto;border-radius:8px}
+.download{display:inline-block;background:#15803d;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;margin-top:10px;font-weight:bold}
+.check{display:flex;align-items:center;gap:8px}
+.check input{width:auto}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:28px 12px;margin-top:50px}
+footer a{color:white;text-decoration:none;margin:0 7px;font-size:13px}
 @media(max-width:600px){
 header{justify-content:center}
-nav{justify-content:center;gap:12px}
-.hero{padding:50px 18px}
-.tool-box{padding:18px}
+nav{justify-content:center}
+.tool{padding:17px}
 }
 </style>
 </head>
 
 <body>
-
 <header>
 <a href="index.html" class="logo">ToolNest</a>
-<nav aria-label="Main navigation">
+<nav>
 <a href="index.html">Home</a>
 <a href="ai-tools.html">AI Tools</a>
 <a href="image-tools.html">Image Tools</a>
 <a href="pdf-tools.html">PDF Tools</a>
-<a href="calculators.html">Calculators</a>
 </nav>
 </header>
 
 <section class="hero">
 <h1>Free Online Image Tools</h1>
-<p>
-Compress, resize and convert your images easily.
-Simple browser-based image tools with no account required.
-</p>
+<p>Compress, resize and convert images easily. Free tools that work directly in your browser.</p>
 </section>
 
 <main class="container">
 
-<section class="section-title">
-<h2>Explore Image Tools</h2>
-<p>Choose a tool and start working with your images.</p>
-</section>
-
-<div class="tool-grid">
-<div class="tool-card">
-<div class="tool-icon">🗜️</div>
-<span class="badge">Available</span>
-<h3>Image Compressor</h3>
-<p>Reduce image file size while choosing your preferred quality.</p>
+<div class="heading">
+<h2>Choose Your Image Tool</h2>
+<p>Simple, fast and free image utilities.</p>
 </div>
 
-<div class="tool-card">
-<div class="tool-icon">📐</div>
-<span class="badge">Available</span>
-<h3>Image Resizer</h3>
-<p>Change image width and height with optional aspect ratio lock.</p>
+<div class="grid">
+<div class="card"><div class="icon">🗜️</div><h3>Image Compressor</h3><p>Reduce image file size and download the compressed image.</p></div>
+<div class="card"><div class="icon">📐</div><h3>Image Resizer</h3><p>Change image dimensions with aspect ratio control.</p></div>
+<div class="card"><div class="icon">🔄</div><h3>Image Converter</h3><p>Convert images into JPG, PNG or WEBP format.</p></div>
 </div>
 
-<div class="tool-card">
-<div class="tool-icon">🔄</div>
-<span class="badge">Available</span>
-<h3>Image Converter</h3>
-<p>Convert supported images to JPG, PNG or WEBP formats.</p>
-</div>
-</div>
-
-<!-- IMAGE COMPRESSOR -->
-<section class="tool-box" id="compressor">
-<h2>1. Free Image Compressor</h2>
-<p>Choose an image, adjust quality and download a smaller version.</p>
-
+<section class="tool" id="compressor">
+<h2>1. Image Compressor</h2>
+<p>Reduce image size by adjusting image quality.</p>
+<label>Select Image</label>
 <input type="file" id="compressFile" accept="image/*">
-
-<label for="quality">Image Quality: <span id="qualityValue">75%</span></label>
-<input type="range" id="quality" min="10" max="100" value="75" style="width:100%">
-
-<button onclick="compressImage()">Compress Image</button>
-
-<div id="compressResult" class="result" aria-live="polite">Select an image to begin.</div>
-<img id="compressPreview" class="preview" alt="Compressed image preview" hidden>
-<a id="compressDownload" hidden download="compressed-image.jpg">
-<button type="button">Download Compressed Image</button>
-</a>
+<label>Quality: <span id="qualityText">75%</span></label>
+<input type="range" id="quality" min="10" max="100" value="75">
+<button id="compressBtn" onclick="compressImage()">Compress Image</button>
+<div class="result" id="compressResult" aria-live="polite">Select an image to begin.</div>
+<img class="preview" id="compressPreview" hidden alt="Compressed image preview">
+<a class="download" id="compressDownload" hidden>Download Compressed Image</a>
 </section>
 
-<!-- IMAGE RESIZER -->
-<section class="tool-box" id="resizer">
-<h2>2. Free Image Resizer</h2>
-<p>Enter your desired dimensions and resize your picture.</p>
-
+<section class="tool" id="resizer">
+<h2>2. Image Resizer</h2>
+<p>Enter a new width or height. The other dimension can adjust automatically.</p>
+<label>Select Image</label>
 <input type="file" id="resizeFile" accept="image/*">
-
-<label for="resizeWidth">Width (pixels)</label>
-<input type="number" id="resizeWidth" min="1" max="10000" placeholder="Width">
-
-<label for="resizeHeight">Height (pixels)</label>
-<input type="number" id="resizeHeight" min="1" max="10000" placeholder="Height">
-
-<label style="display:flex;align-items:center;gap:8px">
-<input type="checkbox" id="keepRatio" checked style="width:auto">
-Keep aspect ratio
-</label>
-
-<button onclick="resizeImage()">Resize Image</button>
-
-<div id="resizeResult" class="result" aria-live="polite">Select an image to begin.</div>
-<img id="resizePreview" class="preview" alt="Resized image preview" hidden>
-<a id="resizeDownload" hidden download="resized-image.png">
-<button type="button">Download Resized Image</button>
-</a>
+<label>Width (pixels)</label>
+<input type="number" id="resizeWidth" min="1" max="10000" placeholder="Enter width">
+<label>Height (pixels)</label>
+<input type="number" id="resizeHeight" min="1" max="10000" placeholder="Enter height">
+<label class="check"><input type="checkbox" id="keepRatio" checked> Keep aspect ratio</label>
+<button id="resizeBtn" onclick="resizeImage()">Resize Image</button>
+<div class="result" id="resizeResult" aria-live="polite">Select an image to begin.</div>
+<img class="preview" id="resizePreview" hidden alt="Resized image preview">
+<a class="download" id="resizeDownload" hidden>Download Resized Image</a>
 </section>
 
-<!-- IMAGE CONVERTER -->
-<section class="tool-box" id="converter">
-<h2>3. Free Image Format Converter</h2>
-<p>Convert your image into JPG, PNG or WEBP format.</p>
-
+<section class="tool" id="converter">
+<h2>3. Image Format Converter</h2>
+<p>Convert an image into JPG, PNG or WEBP format.</p>
+<label>Select Image</label>
 <input type="file" id="convertFile" accept="image/*">
-
-<label for="format">Select Output Format</label>
+<label>Output Format</label>
 <select id="format">
 <option value="image/jpeg">JPG</option>
 <option value="image/png">PNG</option>
 <option value="image/webp">WEBP</option>
 </select>
-
-<button onclick="convertImage()">Convert Image</button>
-
-<div id="convertResult" class="result" aria-live="polite">Select an image to begin.</div>
-<img id="convertPreview" class="preview" alt="Converted image preview" hidden>
-<a id="convertDownload" hidden download="converted-image.jpg">
-<button type="button">Download Converted Image</button>
-</a>
+<button id="convertBtn" onclick="convertImage()">Convert Image</button>
+<div class="result" id="convertResult" aria-live="polite">Select an image to begin.</div>
+<img class="preview" id="convertPreview" hidden alt="Converted image preview">
+<a class="download" id="convertDownload" hidden>Download Converted Image</a>
 </section>
 
-<section class="info">
+<section class="tool">
 <h2>Why Use ToolNest Image Tools?</h2>
-<p>
-Our image utilities are designed to help you prepare pictures
-for websites, social media, documents and everyday projects.
-</p>
-<p>
-Image processing happens directly in your browser using
-JavaScript and HTML Canvas. Your selected image is not uploaded
-to a ToolNest server by these tools.
-</p>
-<p>
-<strong>Note:</strong> JPG does not support transparency.
-Transparent areas may appear with a white background when
-converting to JPG.
-</p>
+<p>These tools help you prepare images for websites, documents, social media and everyday projects.</p>
+<p>All image processing happens locally in your browser. Your selected images are not uploaded to a ToolNest server by these tools.</p>
+<p>Note: JPG does not support transparency. Transparent areas become white when converting to JPG.</p>
 </section>
 
-<section style="margin-top:35px">
-<div class="section-title">
+<section class="tool">
 <h2>Frequently Asked Questions</h2>
-</div>
-
-<div class="faq">
-<h3>Are these image tools free?</h3>
-<p>Yes. The image compressor, resizer and converter on this page are free to use.</p>
-</div>
-
-<div class="faq">
+<h3>Are these tools free?</h3>
+<p>Yes. All three image tools are free to use.</p>
 <h3>Do I need to install software?</h3>
-<p>No. You can use these tools directly in a modern web browser.</p>
-</div>
-
-<div class="faq">
-<h3>Are my images uploaded to a server?</h3>
-<p>No. These tools process selected images locally in your browser.</p>
-</div>
-
-<div class="faq">
-<h3>Which image formats are supported?</h3>
-<p>Common browser-supported image formats can be used. Output formats include JPG, PNG and WEBP.</p>
-</div>
+<p>No. Use them directly in a modern web browser.</p>
+<h3>Are my images uploaded?</h3>
+<p>No. Image processing happens locally on your device.</p>
+<h3>Which formats are supported?</h3>
+<p>Browser-supported image formats can be used. Output formats include JPG, PNG and WEBP.</p>
 </section>
 
 </main>
@@ -249,209 +159,160 @@ converting to JPG.
 </footer>
 
 <script>
-const qualityInput=document.getElementById("quality");
+const $=id=>document.getElementById(id);
 
-qualityInput.addEventListener("input",()=>{
-  document.getElementById("qualityValue").textContent=qualityInput.value+"%";
+$("quality").addEventListener("input",()=>{
+ $("qualityText").textContent=$("quality").value+"%";
 });
 
+function formatBytes(bytes){
+ if(bytes<1024)return bytes+" bytes";
+ if(bytes<1048576)return (bytes/1024).toFixed(1)+" KB";
+ return (bytes/1048576).toFixed(2)+" MB";
+}
+
 function loadImage(file){
-  return new Promise((resolve,reject)=>{
-    if(!file || !file.type.startsWith("image/")){
-      reject(new Error("Please select a valid image file."));
-      return;
-    }
-
-    const url=URL.createObjectURL(file);
-    const img=new Image();
-
-    img.onload=()=>resolve({img,url});
-    img.onerror=()=>{
-      URL.revokeObjectURL(url);
-      reject(new Error("Unable to read this image."));
-    };
-
-    img.src=url;
-  });
+ return new Promise((resolve,reject)=>{
+  if(!file||!file.type.startsWith("image/")){
+   reject(new Error("Please select a valid image."));
+   return;
+  }
+  const url=URL.createObjectURL(file);
+  const img=new Image();
+  img.onload=()=>resolve({img,url});
+  img.onerror=()=>{
+   URL.revokeObjectURL(url);
+   reject(new Error("Unable to open this image."));
+  };
+  img.src=url;
+ });
 }
 
 function canvasBlob(canvas,type,quality){
-  return new Promise((resolve,reject)=>{
-    canvas.toBlob(blob=>{
-      if(blob) resolve(blob);
-      else reject(new Error("Image conversion failed. Please try another format."));
-    },type,quality);
-  });
+ return new Promise((resolve,reject)=>{
+  canvas.toBlob(blob=>{
+   if(blob)resolve(blob);
+   else reject(new Error("Your browser could not process this image."));
+  },type,quality);
+ });
 }
 
-function showResult(resultId,previewId,downloadId,blob,filename){
-  const url=URL.createObjectURL(blob);
-  const preview=document.getElementById(previewId);
-  const download=document.getElementById(downloadId);
-
-  if(preview.dataset.url) URL.revokeObjectURL(preview.dataset.url);
-
-  preview.src=url;
-  preview.dataset.url=url;
-  preview.hidden=false;
-
-  download.href=url;
-  download.download=filename;
-  download.hidden=false;
-
-  document.getElementById(resultId).textContent=
-    "Success! Original and output sizes are shown below.\nOutput size: "+
-    formatBytes(blob.size);
-}
-
-function formatBytes(bytes){
-  if(bytes<1024) return bytes+" bytes";
-  if(bytes<1024*1024) return (bytes/1024).toFixed(1)+" KB";
-  return (bytes/(1024*1024)).toFixed(2)+" MB";
+function showOutput(prefix,blob,filename){
+ const preview=$(prefix+"Preview");
+ const download=$(prefix+"Download");
+ if(preview.dataset.url)URL.revokeObjectURL(preview.dataset.url);
+ const url=URL.createObjectURL(blob);
+ preview.dataset.url=url;
+ preview.src=url;
+ preview.hidden=false;
+ download.href=url;
+ download.download=filename;
+ download.hidden=false;
 }
 
 async function compressImage(){
-  const file=document.getElementById("compressFile").files[0];
-  const result=document.getElementById("compressResult");
-
-  if(!file){
-    result.textContent="Please select an image first.";
-    return;
-  }
-
-  try{
-    result.textContent="Compressing image...";
-
-    const {img,url}=await loadImage(file);
-    const canvas=document.createElement("canvas");
-    canvas.width=img.naturalWidth;
-    canvas.height=img.naturalHeight;
-
-    const ctx=canvas.getContext("2d");
-    ctx.drawImage(img,0,0);
-
-    const quality=Number(qualityInput.value)/100;
-    const blob=await canvasBlob(canvas,"image/jpeg",quality);
-
-    URL.revokeObjectURL(url);
-
-    showResult("compressResult","compressPreview","compressDownload",blob,"compressed-image.jpg");
-
-    result.textContent=
-      "Original size: "+formatBytes(file.size)+
-      "\nCompressed size: "+formatBytes(blob.size)+
-      "\nSelected quality: "+qualityInput.value+"%";
-  }catch(error){
-    result.textContent=error.message;
-  }
+ const file=$("compressFile").files[0];
+ const result=$("compressResult");
+ if(!file){result.textContent="Please select an image first.";return;}
+ const btn=$("compressBtn");
+ btn.disabled=true;
+ result.textContent="Compressing...";
+ let sourceUrl;
+ try{
+  const loaded=await loadImage(file);
+  const img=loaded.img;
+  sourceUrl=loaded.url;
+  const canvas=document.createElement("canvas");
+  canvas.width=img.naturalWidth;
+  canvas.height=img.naturalHeight;
+  canvas.getContext("2d").drawImage(img,0,0);
+  const blob=await canvasBlob(canvas,"image/jpeg",Number($("quality").value)/100);
+  showOutput("compress",blob,"compressed-image.jpg");
+  result.textContent="Original size: "+formatBytes(file.size)+"\nCompressed size: "+formatBytes(blob.size)+"\nQuality: "+$("quality").value+"%";
+ }catch(e){result.textContent=e.message;}
+ finally{
+  if(sourceUrl)URL.revokeObjectURL(sourceUrl);
+  btn.disabled=false;
+ }
 }
 
 async function resizeImage(){
-  const file=document.getElementById("resizeFile").files[0];
-  const result=document.getElementById("resizeResult");
-
-  if(!file){
-    result.textContent="Please select an image first.";
+ const file=$("resizeFile").files[0];
+ const result=$("resizeResult");
+ if(!file){result.textContent="Please select an image first.";return;}
+ const btn=$("resizeBtn");
+ btn.disabled=true;
+ result.textContent="Resizing...";
+ let sourceUrl;
+ try{
+  const loaded=await loadImage(file);
+  const img=loaded.img;
+  sourceUrl=loaded.url;
+  let w=Number($("resizeWidth").value);
+  let h=Number($("resizeHeight").value);
+  if(!w&&!h){result.textContent="Enter a width or height.";return;}
+  if($("keepRatio").checked){
+   const ratio=img.naturalWidth/img.naturalHeight;
+   if(w&&!h)h=Math.round(w/ratio);
+   else if(h&&!w)w=Math.round(h*ratio);
+   else if(w&&h){
+    result.textContent="With aspect ratio enabled, enter only width or height.";
     return;
+   }
+  }else if(!w||!h){
+   result.textContent="Enter both width and height when aspect ratio is disabled.";
+   return;
   }
-
-  try{
-    result.textContent="Resizing image...";
-
-    const {img,url}=await loadImage(file);
-    let width=Number(document.getElementById("resizeWidth").value);
-    let height=Number(document.getElementById("resizeHeight").value);
-
-    if(!width && !height){
-      width=img.naturalWidth;
-      height=img.naturalHeight;
-    }else if(!width){
-      width=Math.round(height*img.naturalWidth/img.naturalHeight);
-    }else if(!height){
-      height=Math.round(width*img.naturalHeight/img.naturalWidth);
-    }
-
-    if(!Number.isInteger(width)||!Number.isInteger(height)||width<1||height<1||width>10000||height>10000){
-      URL.revokeObjectURL(url);
-      result.textContent="Enter valid dimensions between 1 and 10000 pixels.";
-      return;
-    }
-
-    if(document.getElementById("keepRatio").checked){
-      const ratio=img.naturalWidth/img.naturalHeight;
-
-      if(document.getElementById("resizeWidth").value){
-        height=Math.round(width/ratio);
-      }else{
-        width=Math.round(height*ratio);
-      }
-    }
-
-    const canvas=document.createElement("canvas");
-    canvas.width=width;
-    canvas.height=height;
-
-    canvas.getContext("2d").drawImage(img,0,0,width,height);
-
-    const blob=await canvasBlob(canvas,"image/png");
-    URL.revokeObjectURL(url);
-
-    showResult("resizeResult","resizePreview","resizeDownload",blob,"resized-image.png");
-
-    result.textContent=
-      "Original dimensions: "+img.naturalWidth+" × "+img.naturalHeight+
-      "\nNew dimensions: "+width+" × "+height+
-      "\nOutput size: "+formatBytes(blob.size);
-  }catch(error){
-    result.textContent=error.message;
+  if(!Number.isInteger(w)||!Number.isInteger(h)||w<1||h<1||w>10000||h>10000){
+   result.textContent="Dimensions must be between 1 and 10000 pixels.";
+   return;
   }
+  const canvas=document.createElement("canvas");
+  canvas.width=w;
+  canvas.height=h;
+  canvas.getContext("2d").drawImage(img,0,0,w,h);
+  const blob=await canvasBlob(canvas,"image/png");
+  showOutput("resize",blob,"resized-image.png");
+  result.textContent="Original: "+img.naturalWidth+" × "+img.naturalHeight+"\nNew: "+w+" × "+h+"\nOutput size: "+formatBytes(blob.size);
+ }catch(e){result.textContent=e.message;}
+ finally{
+  if(sourceUrl)URL.revokeObjectURL(sourceUrl);
+  btn.disabled=false;
+ }
 }
 
 async function convertImage(){
-  const file=document.getElementById("convertFile").files[0];
-  const result=document.getElementById("convertResult");
-
-  if(!file){
-    result.textContent="Please select an image first.";
-    return;
+ const file=$("convertFile").files[0];
+ const result=$("convertResult");
+ if(!file){result.textContent="Please select an image first.";return;}
+ const btn=$("convertBtn");
+ btn.disabled=true;
+ result.textContent="Converting...";
+ let sourceUrl;
+ try{
+  const loaded=await loadImage(file);
+  const img=loaded.img;
+  sourceUrl=loaded.url;
+  const type=$("format").value;
+  const canvas=document.createElement("canvas");
+  canvas.width=img.naturalWidth;
+  canvas.height=img.naturalHeight;
+  const ctx=canvas.getContext("2d");
+  if(type==="image/jpeg"){
+   ctx.fillStyle="#ffffff";
+   ctx.fillRect(0,0,canvas.width,canvas.height);
   }
-
-  try{
-    result.textContent="Converting image...";
-
-    const {img,url}=await loadImage(file);
-    const format=document.getElementById("format").value;
-
-    const canvas=document.createElement("canvas");
-    canvas.width=img.naturalWidth;
-    canvas.height=img.naturalHeight;
-
-    const ctx=canvas.getContext("2d");
-
-    if(format==="image/jpeg"){
-      ctx.fillStyle="#ffffff";
-      ctx.fillRect(0,0,canvas.width,canvas.height);
-    }
-
-    ctx.drawImage(img,0,0);
-
-    const blob=await canvasBlob(canvas,format,0.92);
-    URL.revokeObjectURL(url);
-
-    let extension="jpg";
-    if(format==="image/png") extension="png";
-    if(format==="image/webp") extension="webp";
-
-    showResult("convertResult","convertPreview","convertDownload",blob,"converted-image."+extension);
-
-    result.textContent=
-      "Conversion successful!\nOutput format: "+extension.toUpperCase()+
-      "\nOutput size: "+formatBytes(blob.size);
-  }catch(error){
-    result.textContent=error.message;
-  }
+  ctx.drawImage(img,0,0);
+  const blob=await canvasBlob(canvas,type,0.92);
+  const ext=type==="image/jpeg"?"jpg":type==="image/png"?"png":"webp";
+  showOutput("convert",blob,"converted-image."+ext);
+  result.textContent="Conversion successful!\nFormat: "+ext.toUpperCase()+"\nOutput size: "+formatBytes(blob.size);
+ }catch(e){result.textContent=e.message;}
+ finally{
+  if(sourceUrl)URL.revokeObjectURL(sourceUrl);
+  btn.disabled=false;
+ }
 }
 </script>
-
 </body>
 </html>
