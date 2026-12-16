@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Online Time and Date Tools | ToolNest</title>
+<meta name="description" content="Use free online time and date tools to calculate date differences, days between dates, time duration, age in days and convert Unix timestamps.">
+<meta name="keywords" content="date difference calculator, days between dates, time duration calculator, age in days calculator, Unix timestamp converter, free time tools">
+<link rel="canonical" href="https://holy-grass-e5a0.mdmostofa009009.workers.dev/time-tools.html">
+<meta property="og:title" content="Free Online Time and Date Tools | ToolNest">
+<meta property="og:description" content="Calculate dates, time durations and Unix timestamps with free online tools.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f8fc;color:#172033;line-height:1.6}
+header{background:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0000000a}
+.logo{font-size:24px;font-weight:bold;color:#2563eb;text-decoration:none}
+nav a{margin-left:15px;color:#334155;text-decoration:none;font-size:14px}
+.hero{padding:55px 20px;text-align:center;color:white;background:linear-gradient(120deg,#1e3a8a,#6366f1)}
+.hero h1{font-size:34px;margin:0 0 10px}
+.hero p{max-width:680px;margin:auto;color:#e0e7ff}
+.container{max-width:1000px;margin:30px auto;padding:0 16px}
+.tool{background:white;padding:24px;margin:20px 0;border-radius:16px;box-shadow:0 5px 22px #00000008}
+.tool h2{margin-top:0;color:#1e3a8a;font-size:22px}
+label{display:block;font-weight:bold;margin-top:12px}
+input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;margin:7px 0}
+button{background:#2563eb;color:white;border:0;padding:11px 17px;border-radius:8px;cursor:pointer;margin:8px 4px 5px 0}
+button:hover{background:#1d4ed8}
+.result{background:#eff6ff;padding:14px;border-radius:8px;margin-top:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+footer{text-align:center;padding:30px;background:#111827;color:#cbd5e1;margin-top:40px}
+footer a{color:#bfdbfe;margin:0 8px}
+@media(max-width:600px){.hero h1{font-size:27px}nav a{margin-left:7px;font-size:12px}.tool{padding:17px}}
+</style>
+</head>
+
+<body>
+<header>
+<a class="logo" href="index.html">ToolNest</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="calculators.html">Calculators</a>
+<a href="study-tools.html">Study Tools</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Free Online Time & Date Tools</h1>
+<p>Calculate date differences, measure time durations and convert timestamps with simple free online tools.</p>
+</section>
+
+<main class="container">
+
+<section class="tool">
+<h2>1. Date Difference Calculator</h2>
+<p>Find the exact difference between two calendar dates in years, months and days.</p>
+
+<label>Start Date</label>
+<input type="date" id="startDate">
+
+<label>End Date</label>
+<input type="date" id="endDate">
+
+<button onclick="dateDifference()">Calculate Difference</button>
+<div class="result" id="dateResult">Your date difference will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>2. Days Between Dates Calculator</h2>
+<p>Calculate the total number of days between two dates.</p>
+
+<label>First Date</label>
+<input type="date" id="firstDate">
+
+<label>Second Date</label>
+<input type="date" id="secondDate">
+
+<button onclick="daysBetween()">Calculate Days</button>
+<div class="result" id="daysResult">Your total days will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>3. Time Duration Calculator</h2>
+<p>Calculate the duration between two times, including overnight periods.</p>
+
+<label>Start Time</label>
+<input type="time" id="startTime">
+
+<label>End Time</label>
+<input type="time" id="endTime">
+
+<button onclick="timeDuration()">Calculate Duration</button>
+<div class="result" id="durationResult">Your time duration will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>4. Age in Days Calculator</h2>
+<p>Find how many days you have lived since your date of birth.</p>
+
+<label>Your Date of Birth</label>
+<input type="date" id="birthDate">
+
+<button onclick="ageInDays()">Calculate My Age in Days</button>
+<div class="result" id="ageDaysResult">Your age in days will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>5. Unix Timestamp Converter</h2>
+<p>Convert a Unix timestamp into a readable date or convert a date into a Unix timestamp.</p>
+
+<label>Enter Unix Timestamp (seconds or milliseconds)</label>
+<input type="number" id="timestampInput" placeholder="Example: 1735689600">
+
+<button onclick="timestampToDate()">Convert to Date</button>
+
+<div class="result" id="timestampResult">Converted date will appear here.</div>
+
+<label>Choose Date and Time</label>
+<input type="datetime-local" id="dateTimeInput">
+
+<button onclick="dateToTimestamp()">Convert Date to Timestamp</button>
+<div class="result" id="dateTimestampResult">Unix timestamp will appear here.</div>
+</section>
+
+<section class="tool">
+<h2>Why Use ToolNest Time Tools?</h2>
+<p>Time and date calculations are useful for everyday planning, work schedules, study planning, project management and personal milestones.</p>
+<ul>
+<li>Calculate date differences quickly.</li>
+<li>Measure working hours and time durations.</li>
+<li>Find your total age in days.</li>
+<li>Convert Unix timestamps easily.</li>
+<li>Works on phones, tablets and computers.</li>
+<li>No registration required.</li>
+</ul>
+</section>
+
+<section class="tool">
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is a date difference calculator?</h3>
+<p>It calculates the amount of time between two calendar dates.</p>
+
+<h3>What is a Unix timestamp?</h3>
+<p>A Unix timestamp represents the number of seconds or milliseconds elapsed since January 1, 1970, in UTC.</p>
+
+<h3>Can I calculate overnight time duration?</h3>
+<p>Yes. The time duration calculator treats an end time earlier than the start time as the following day.</p>
+
+<h3>Does ToolNest store my dates?</h3>
+<p>No. These calculations happen locally in your browser. Your entered dates are not sent to our server by these tools.</p>
+</section>
+
+</main>
+
+<footer>
+<p>ToolNest - Free Online Tools for Everyone</p>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+<p>© 2026 ToolNest. All rights reserved.</p>
+</footer>
+
+<script>
+function getDateValue(id){
+let v=document.getElementById(id).value;
+if(!v)return null;
+let p=v.split('-').map(Number);
+return new Date(Date.UTC(p[0],p[1]-1,p[2]));
+}
+
+function dateDifference(){
+let a=getDateValue('startDate');
+let b=getDateValue('endDate');
+if(!a||!b){
+document.getElementById('dateResult').textContent='Please select both dates.';
+return;
+}
+if(a>b)[a,b]=[b,a];
+
+let years=b.getUTCFullYear()-a.getUTCFullYear();
+let months=b.getUTCMonth()-a.getUTCMonth();
+let days=b.getUTCDate()-a.getUTCDate();
+
+if(days<0){
+months--;
+let previousMonth=new Date(Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),0));
+days+=previousMonth.getUTCDate();
+}
+if(months<0){
+years--;
+months+=12;
+}
+let total=Math.round((b-a)/86400000);
+
+document.getElementById('dateResult').textContent=
+`Difference: ${years} years, ${months} months and ${days} days.\nTotal: ${total.toLocaleString()} days.`;
+}
+
+function daysBetween(){
+let a=getDateValue('firstDate');
+let b=getDateValue('secondDate');
+if(!a||!b){
+document.getElementById('daysResult').textContent='Please select both dates.';
+return;
+}
+let total=Math.abs(Math.round((b-a)/86400000));
+document.getElementById('daysResult').textContent=
+`There are ${total.toLocaleString()} days between the selected dates.\nThis calculation excludes the starting date.`;
+}
+
+function timeDuration(){
+let a=document.getElementById('startTime').value;
+let b=document.getElementById('endTime').value;
+if(!a||!b){
+document.getElementById('durationResult').textContent='Please select both times.';
+return;
+}
+let [ah,am]=a.split(':').map(Number);
+let [bh,bm]=b.split(':').map(Number);
+let start=ah*60+am;
+let end=bh*60+bm;
+if(end<start)end+=1440;
+let total=end-start;
+let hours=Math.floor(total/60);
+let minutes=total%60;
+document.getElementById('durationResult').textContent=
+`Duration: ${hours} hours and ${minutes} minutes.\nTotal minutes: ${total}.`;
+}
+
+function ageInDays(){
+let birth=getDateValue('birthDate');
+if(!birth){
+document.getElementById('ageDaysResult').textContent='Please select your date of birth.';
+return;
+}
+let now=new Date();
+let today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+if(birth.getTime()>today){
+document.getElementById('ageDaysResult').textContent='Date of birth cannot be in the future.';
+return;
+}
+let total=Math.floor((today-birth.getTime())/86400000);
+document.getElementById('ageDaysResult').textContent=
+`You have lived approximately ${total.toLocaleString()} days.`;
+}
+
+function timestampToDate(){
+let v=document.getElementById('timestampInput').value.trim();
+if(!v){
+document.getElementById('timestampResult').textContent='Please enter a timestamp.';
+return;
+}
+let n=Number(v);
+if(!Number.isFinite(n)){
+document.getElementById('timestampResult').textContent='Please enter a valid number.';
+return;
+}
+let ms=Math.abs(n)>=100000000000?n:n*1000;
+let d=new Date(ms);
+if(Number.isNaN(d.getTime())){
+document.getElementById('timestampResult').textContent='Timestamp is outside the supported date range.';
+return;
+}
+document.getElementById('timestampResult').textContent=
+`Local date and time: ${d.toLocaleString()}\nUTC: ${d.toUTCString()}`;
+}
+
+function dateToTimestamp(){
+let v=document.getElementById('dateTimeInput').value;
+if(!v){
+document.getElementById('dateTimestampResult').textContent='Please choose a date and time.';
+return;
+}
+let d=new Date(v);
+let seconds=Math.floor(d.getTime()/1000);
+document.getElementById('dateTimestampResult').textContent=
+`Unix timestamp (seconds): ${seconds}\nUnix timestamp (milliseconds): ${d.getTime()}`;
+}
+
+let today=new Date();
+let dateString=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
+document.getElementById('endDate').value=dateString;
+document.getElementById('secondDate').value=dateString;
+document.getElementById('birthDate').max=dateString;
+</script>
+</body>
+</html>
